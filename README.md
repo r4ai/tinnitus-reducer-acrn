@@ -93,7 +93,7 @@ $ pnpm tauri build
 
 ### Technology stack
 
-- Framework: [Tauri](https://tauri.studio/)
+- Framework: [Tauri](https://tauri.app/)
 - Frontend:
   - Language: TypeScript
   - Framework: Svelte
